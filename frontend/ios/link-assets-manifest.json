@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/AlQuranAli-L3A83.ttf",
+      "sha1": "96cc799304e09cd25e82dab1c0860846b9f55160"
+    },
+    {
+      "path": "assets/fonts/KFGQPC Uthmanic Script HAFS Regular.ttf",
+      "sha1": "3ddb083bedf280414236c2f8fd1dc23e89d8e22a"
+    },
+    {
+      "path": "assets/fonts/qaloon-v8-full-org.ttf",
+      "sha1": "0d1b0de215133f4e3e7c00c1e39537da0705b1f4"
+    },
+    {
+      "path": "assets/fonts/qaloon.10.ttf",
+      "sha1": "ba9b4709a1038e334cbfdd6de34e8bf84b39af6d"
+    },
+    {
+      "path": "assets/fonts/QCF_BSML.TTF",
+      "sha1": "36fc556b753e3c359147efb5c346b0012e44e0b6"
+    }
+  ]
+}

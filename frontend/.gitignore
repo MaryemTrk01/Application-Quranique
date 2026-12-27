@@ -1,0 +1,117 @@
+# macOS
+.DS_Store
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# React Native
+*.jsbundle
+.expo/
+.expo-shared/
+
+# Metro
+.metro-health-check*
+
+# Android
+android/.gradle/
+android/app/build/ 
+android/build/
+android/.cxx/
+android/local.properties
+android/*.iml
+android/*.hprof
+android/.idea/
+android/.cxx/
+android/*.keystore
+!android/debug.keystore
+
+# iOS
+ios/build/
+ios/Pods/
+ios/DerivedData/
+ios/*.xcworkspace
+ios/*.xcodeproj/project.xcworkspace/
+ios/*.xcuserstate
+ios/*.pbxuser
+ios/*.mode1v3
+ios/*.mode2v3
+ios/*.perspectivev3
+ios/xcuserdata/
+ios/*.hmap
+ios/*.ipa
+
+# Xcode
+*.xcuserstate
+*.xcworkspace
+*.xcodeproj
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+
+# Ruby / CocoaPods
+Gemfile.lock
+ios/Podfile.lock
+ios/Pods/
+vendor/bundle/
+
+# Fastlane
+**/fastlane/report.xml
+**/fastlane/Preview.html
+**/fastlane/screenshots
+**/fastlane/test_output
+
+# Testing
+/coverage
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Editor/IDE
+.idea/
+.vscode/
+.bundle/
+
+# Misc
+*.hprof
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Android Studio/IntelliJ
+android/.idea/
+android/*.iml
+android/.gradle/
+android/local.properties
+android/*.hprof
+android/.cxx/
+android/app/build/
+android/build/
+android/.cxx/
+android/.DS_Store
+android/.settings/
+android/.externalNativeBuild/
+android/captures/
+android/.project
+android/.classpath
+android/.metadata/
+android/.recommenders/
+android/.factorypath
+android/.apt_generated/
+android/.apt_generated_tests/
+android/.settings/
+android/.loadpath
+android/.externalToolBuilders/
+android/.vscode/

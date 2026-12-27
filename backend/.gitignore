@@ -1,0 +1,100 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.idea/
+.vscode/
+
+# Data (ignore generated/user-uploaded data, but keep the folder itself)
+data/pages/
+!data/pages/.gitkeep
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Audio files (large files that shouldn't be in git)
+data/quran_audio/
+!data/quran_audio/.gitkeep
+
+# Additional logs
+logs/
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage and test files
+coverage/
+.nyc_output
+
+# Temporary files
+tmp/
+temp/
+
+# Package files
+*.tgz
+.yarn-integrity
+
+# Miscellaneous
+*.tmp
+*.swp
+*.swo
+
+# Docker
+.dockerignore.dev
+docker-compose.override.yml
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# PM2 ecosystem file
+ecosystem.config.js
+
+# Build artifacts
+build/
+dist/
+
+# Cache directories
+.cache/
+.parcel-cache/
+
+# TypeScript
+*.tsbuildinfo
+
+# ESLint cache
+.eslintcache
+
+# Prettier cache
+.prettiercache
+
+# Optional REPL history
+.node_repl_history
+
+# Lock files (keep package-lock.json but ignore others)
+yarn.lock
+pnpm-lock.yaml
+
+# Runtime data
+pids/
+*.pid.lock
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+
