@@ -15,8 +15,6 @@ Thumbs.db
 .vscode/
 
 # Data (ignore generated/user-uploaded data, but keep the folder itself)
-data/pages/
-!data/pages/.gitkeep
 
 # Environment variables
 .env
@@ -26,8 +24,6 @@ data/pages/
 .env.production.local
 
 # Audio files (large files that shouldn't be in git)
-data/quran_audio/
-!data/quran_audio/.gitkeep
 
 # Additional logs
 logs/
